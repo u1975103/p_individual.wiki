@@ -1,0 +1,1 @@
+A la practica d'avui hem començat a utilitzar GitHub, crear el primer repositori, aprendre a instal·lar i utilitzar el programa d'escriptori del GitHub i també a crear Issues.
