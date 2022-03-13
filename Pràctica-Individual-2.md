@@ -1,2 +1,5 @@
 Primer he creat el personal access token, per crear-lo, vaig anar a l'apartat "Settings" en el desplegable que es troba a dalt a la dreta de la pantalla. Després accedint a "Developer settings" en la llista que apareix a l'esquerra, i finalment a l'opció de "Personal Access Tokens". Fent click a "Generate new token" ens apareix una pantalla on podem triar les diferents opcions del token, com la duració o els permisos d'accés, i per acabar fem click a "Generate Token", ens apareix el token generat (una cadena de caràcters) que podem copiar i utilitzar més endavant.
 
+Després he fet canvis en els fitxers .html, .css i .js de la pràctica, afegint botons, canviant estils (utilitzant el GRID) i afegint funcions js per navegar entre les pàgines.
+
+Al principi m'ha costat entendre com funciona el GRID, però després de provar diferents coses, ara entenc com s'utilitza i he afegit 2 exemples en la pràctica, un pel menú del joc Memory, i l'altre per mostrar les cartes d'una manera ben presentada.
