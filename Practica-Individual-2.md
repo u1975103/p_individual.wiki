@@ -1,0 +1,2 @@
+Primer he creat el personal access token, per crear-lo, vaig anar a l'apartat "Settings" en el desplegable que es troba a dalt a la dreta de la pantalla. Després accedint a "Developer settings" en la llista que apareix a l'esquerra, i finalment a l'opció de "Personal Access Tokens". Fent click a "Generate new token" ens apareix una pantalla on podem triar les diferents opcions del token, com la duració o els permisos d'accés, i per acabar fem click a "Generate Token", ens apareix el token generat (una cadena de caràcters) que podem copiar i utilitzar més endavant.
+
